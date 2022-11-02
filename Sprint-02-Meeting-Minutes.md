@@ -1,0 +1,8 @@
+PLANNING MEETING MINUTES:
+
+Scrum master Nushrat divided the total work amongst the active team members based on their skills & interest. Product owner, Rifat managed the meetings, and he presented us with necessary requirements for our project.
+
+0n 25-9-22, we went for a meeting and scrum master Nushrat told mehedi to collect necessary images (also edit them in photoshop), provide useful documents which we’ll need for our websites. Then srummaster also told the developers to wait until all the documents are provided then they can start their work.
+On 2-10-22, we sat for another meeting & in that meeting we basically planned the total layout and structured of our website and what contents there will be in it, & whose duty is to complete those portions. Then the product owner also gave requirements which are needed according to the plan of the scrum master.The developers were requested to start their work.
+On 12-10-22, another meeting was managed & the scrum master wanted for updates on the webpage. Abrar and Nushrat, scrum master herself had completed their individual portions but the were still working on the functionalities of their webpages. Mohotina and Rifat had almost completed their portions, with a little bit of task remaining. .The scrum master told them to complete their task as soon as possible. And to help each other through online platforms.
+On 24-10-22, a final meeting was arranged and every member had completed their task with days of hard work and contributed in equal portion. Scrummaster is satisfied with the total work.
