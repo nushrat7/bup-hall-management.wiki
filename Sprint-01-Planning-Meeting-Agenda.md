@@ -1,8 +1,8 @@
-ScrumMaster: Nushrat Sharmin Product Owner: Arafat Rifat
+**ScrumMaster:** Nushrat Sharmin **Product Owner:** Arafat Rifat
 
 According to approval of all the members in the group, we had a meeting on 14/9/2022 at 03:30 pm in BUP Library on “ BUP Hall Management System” . It was mandatory for every group member to be present on the meeting.
 
-PLANNING MEETING AGENDA:
+**PLANNING MEETING AGENDA:** 
 
 On mutual agreement the entire project-work was divided amongst the five members. They are was follows:
 
